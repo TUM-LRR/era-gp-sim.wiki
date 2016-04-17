@@ -13,3 +13,16 @@ Mitglieder: [@TobiasHoll](https://github.com/TobiasHoll), [@ProfPille](https://g
 Mitglieder: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@ERA-Andi](https://github.com/ERA-Andi)
 
 > TODO: Sollen hier auch die echten Namen stehen?
+
+
+## Funktionsweise des Interpreters
+
+Außerdem haben wir uns erste Gedanken über den grundsätzlichen Aufbau und das Zusammenspiel der einzelnen Komponenten gemacht. Dabei wurden verschiedene Herangehensweisen diskutiert, aber wir haben uns auf folgendes Konzept geeinigt. Genauere Erklärungen und eine erweiterte Ausarbeitung folgen dann in einigen Wochen:
+
+ - Der Core enthält alle aktuellen Daten in abstrakter Form, die aber von der Architektur entsprechend aufgelöst werden können.
+ - Die Architektur enhält Informationen über den Aufbau der ISA und implementiert die konkreten Funktionen. Desweiteren sind dort die Dokumentation, Fehler und eventuelle Hilfestellungen und Hinweise für den Programmierer hinterlegt.
+ - Der Core gibt die vom Parser erhaltenen Informationen an die jeweilige Architektur weiter und verändert entsprechend die abstrakten Daten.
+ - Der Parser muss die Nutzereingabe architekturspezifisch einlesen.
+ - Die GUI passt sich entsprechend der Informationen aus der Architektur an.
+
+> TODO: stimmt das alles so? Kann vielleicht einer aus dem jeweiligen Team noch ein paar Sachen schreiben, wenn demjenigen noch was einfällt.
