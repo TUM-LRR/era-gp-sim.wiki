@@ -4,7 +4,7 @@
 Mitglieder: [@goldsborough](https://github.com/goldsborough), [@0xdelta](https://github.com/0xdelta), [@yuriyarabskyy](https://github.com/yuriyarabskyy), [@ErikP0](https://github.com/ErikP0)
 
 - Das "Parser" Team, das für das parsen der Eingabe zuständig ist.  
-Mitglieder: ------, ------ (einer von beiden fehlt noch oder habe ich übersehen? Und [DXIS](https://github.com/DXIS) kann ich nicht zuordnen ^^)
+Mitglieder: [@DXIS](https://github.com/DXIS), [@kreudom](https://github.com/kreudom) (bitte Korrigieren, falls falsch, [@kreudom](https://github.com/kreudom)!)
 
 - Das "Core" Team, das die Grundfunktionalität des Interpreters implementiert.  
 Mitglieder: [@TobiasHoll](https://github.com/TobiasHoll), [@ProfPille](https://github.com/ProfPille), [@janschopohl](https://github.com/janschopohl)
