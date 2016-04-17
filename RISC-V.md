@@ -2,7 +2,7 @@
 
 The following instructions exist within RISC-V and should be implemented in the architecture interpreter.
 
-## RV32I Base Integer ISA
+## RV32I Base Integer Instruction Set
 
 These instructions are the base of all RISC-V processors.
 
