@@ -19,10 +19,9 @@ Mitglieder: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://git
 
 Außerdem haben wir uns erste Gedanken über den grundsätzlichen Aufbau und das Zusammenspiel der einzelnen Komponenten gemacht. Dabei wurden verschiedene Herangehensweisen diskutiert, aber wir haben uns auf folgendes Konzept geeinigt. Genauere Erklärungen und eine erweiterte Ausarbeitung folgen dann in einigen Wochen:
 
- - Der Core enthält alle aktuellen Daten in abstrakter Form, die aber von der Architektur entsprechend aufgelöst werden können.
- - Die Architektur enhält Informationen über den Aufbau der ISA und implementiert die konkreten Funktionen. Desweiteren sind dort die Dokumentation, Fehler und eventuelle Hilfestellungen und Hinweise für den Programmierer hinterlegt.
- - Der Core gibt die vom Parser erhaltenen Informationen an die jeweilige Architektur weiter und verändert entsprechend die abstrakten Daten.
- - Der Parser muss die Nutzereingabe architekturspezifisch einlesen.
- - Die GUI passt sich entsprechend der Informationen aus der Architektur an.
+ - Der **Core** enthält alle aktuellen Daten in abstrakter Form, die aber von der Architektur entsprechend aufgelöst werden können. Außerdem gibt er die vom Parser erhaltenen Informationen an die jeweilige Architektur weiter und verändert entsprechend die abstrakten Daten.
+ - Die **Architektur** enhält Informationen über den Aufbau der ISA und implementiert die konkreten Funktionen. Desweiteren sind dort die Dokumentation, Fehler und eventuelle Hilfestellungen und Hinweise für den Programmierer hinterlegt. Momentan planen wir, jede Architektur eine eigene C++-Bibliothek zu behandeln.
+ - Der **Parser** analysiert den Assemblertext lexikalisch und syntaktisch (d.h. hier werden auch die verschiedenen Assemblerdialekte abstrahiert) und stellt die abstrakte Darstellungsweise dem Core zur Verfügung.
+ - Die **GUI** passt sich entsprechend der Informationen aus der Architektur an und bietet Möglichkeiten zur Visualisierung der Programmausgabe an.
 
 > TODO: stimmt das alles so? Kann vielleicht einer aus dem jeweiligen Team noch ein paar Sachen schreiben, wenn demjenigen noch was einfällt.
