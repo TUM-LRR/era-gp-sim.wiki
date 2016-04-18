@@ -1,12 +1,16 @@
-# Important RISC-V Instructions
+# RISC-V
+
+This document provides the most important information about RISC V. The full specification of RISC V can be found here: [http://riscv.org/specifications/](http://riscv.org/specifications/)
+
+## Important RISC-V Instructions
 
 The following instructions exist within RISC-V and should be implemented in the architecture interpreter.
 
-## RV32I Base Integer Instruction Set
+### RV32I Base Integer Instruction Set
 
 These instructions are the base of all RISC-V processors.
 
-### OP-IMM
+#### OP-IMM
 
 Integer Register-Immediate Instructions. In general 12 bit immediates are used.
 
@@ -20,19 +24,19 @@ Integer Register-Immediate Instructions. In general 12 bit immediates are used.
 * **SRLI dest, src, imm** ; Logical right shift with 5 bit imm
 * **SRAI dest, src, imm** ; Arithmetical right shift with 5 bit imm
 
-### LUI
+#### LUI
 
 Load upper immediate.
 
 * **LUI dest, imm** ; Stores the 20 bit immediate in the upper bits of dest (Can be used to build integer constants: First the upper bits are loaded, and then the lower bits are ORed via the ORI instruction).
 
-### AUIPC
+#### AUIPC
 
 Add upper immediate to pc.
 
 * **AUIPC dest, imm** ; Adds the 20 bit immediate to the upper bits of the pc and stores the result in dest (Can be used to jump anywere in combination with the JALR instruction).
 
-### OP
+#### OP
 
 Integer Register-Register Operations.
 
@@ -47,19 +51,19 @@ Integer Register-Register Operations.
 * **SUB dest, src1, src2**
 * **SRA dest, src1, src2** ; Arithmetical shift respectively
 
-### JAL
+#### JAL
 
 Jump And link (or unconditional jumps).
 
 * **JAL dest, offset** ; Offset is 20 bit (signed) and interpreted as a multiples of 2 bytes. So offset*2 is added to the pc. The address of the instruction following after the jump is stored in dest.
 
-### JALR
+#### JALR
 
 Jump and link register (or unconditional jumps).
 
 * **JALR dest, base, offset** ; The pc is set to base + offset (12 bit) with setting the least significant bit to 0. The adress of the instruction following after the jump is stored in dest.
 
-### BRANCH
+#### BRANCH
 
 Branch instructions compare two registers (or conditional jumps). They use a 12 bit offset, multiplied by 2. If the condition succeeds, the offset will be added to the pc to give the target address.
 
@@ -72,7 +76,7 @@ Branch instructions compare two registers (or conditional jumps). They use a 12 
 
 Additionally, BGT, BGTU, BLE and BLEU can be constructed using the instructions above.
 
-### LOAD
+#### LOAD
 
 Loads copy from memory in register. The address is obtained by adding base + offset (12 bit).
 
@@ -82,10 +86,30 @@ Loads copy from memory in register. The address is obtained by adding base + off
 * **LB dest, base, offset** ; sign extends 8 bits
 * **LBU dest, base, offset** ; zero extends 8 bits
 
-### STORE
+#### STORE
 
 Loads copy from register and write into memory. The address is obtained by adding base + offset (12 bit).
 
 * **SW base, src, offset** ; 32 bits
 * **SH base, src, offset** ; lower 16 bits of src
 * **SB base, src, offset** ; lower 8 bits of src
+
+### "M" Extension for for Integer Multiplication and Division
+
+Only the instructions for RV32 are listed.
+
+#### Multiplication
+
+* **MUL dest, src1, src2** ; Places lower 32 bits of multiplication in dest
+* **MULH dest, src, src2** ; Places higher 32 bits of multiplication in dest (signed * signed)
+* **MULHU dest, src, src2** ; as above (but unsigned * unsigned)
+* **MULHSU dest, src, src2** ; as above (but signed * unsigned)
+
+#### Division
+
+* **DIV dest, src1, src2** ; dest = src1 / src2 (with dest != src1 && dest != src2)
+* **DIVU dest, src1, src2** ; same as above but unsigned
+* **REM dest, src1, src2** ; dest = remainder of src1 / src2
+* **REMU dest, src1, src2** ; same as above but unsigned
+
+Have a look at the RISC V specification for the semantics of division by zero/overflow.
