@@ -1,8 +1,8 @@
 # Protokolle der Parser-Gruppe
 
-## Protokoll – Parser-Teilgruppe 20. 04. 2016
+## 20.04.2016 – 10:00 Uhr
 
-**Anwesend**: kreudom, DXIS
+**Anwesend**: [kreudom](https://github.com/kreudom), [DXIS](https://github.com/DXIS)
 
 * [Parser-Generatoren](https://en.wikipedia.org/wiki/Comparison_of_parser_generators),
 vereinfacht eventuell Bauen von Parsern/Präprozessoren usw.
