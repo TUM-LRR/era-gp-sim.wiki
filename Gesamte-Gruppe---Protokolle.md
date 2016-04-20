@@ -1,4 +1,8 @@
-## Gruppenaufteilung
+# Protokolle bei Treffen der gesamten Gruppe
+
+## 14.04.16, 16:15 Uhr
+
+### Gruppenaufteilung
 
 - Das "Arch"-Team, welches sich um die Implementierung architekturspezifischer Eigenschaften kümmert (primär RISC V).  
 Mitglieder: [@goldsborough](https://github.com/goldsborough), [@0xdelta](https://github.com/0xdelta), [@yuriyarabskyy](https://github.com/yuriyarabskyy), [@ErikP0](https://github.com/ErikP0)
@@ -15,7 +19,7 @@ Mitglieder: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://git
 > TODO: Sollen hier auch die echten Namen stehen?
 
 
-## Funktionsweise des Interpreters
+### Funktionsweise des Interpreters
 
 Außerdem haben wir uns erste Gedanken über den grundsätzlichen Aufbau und das Zusammenspiel der einzelnen Komponenten gemacht. Dabei wurden verschiedene Herangehensweisen diskutiert, aber wir haben uns auf folgendes Konzept geeinigt. Genauere Erklärungen und eine erweiterte Ausarbeitung folgen dann in einigen Wochen:
 
