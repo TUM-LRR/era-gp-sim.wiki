@@ -37,8 +37,7 @@ Außerdem haben wir uns erste Gedanken über den grundsätzlichen Aufbau und das
 
 **Donnerstag 28.04.2016, 14:00 MEZ**
 
-**vor dem gewohnten Raum** 
->TODO:: weiß jemand die Raumnummer auswendig?
+**vor dem gewohnten Raum (01.08.011)**
 
 1. Bericht der Teams
 
@@ -64,4 +63,4 @@ Außerdem haben wir uns erste Gedanken über den grundsätzlichen Aufbau und das
         * [Asynchnonous](https://github.com/henry-ch/asynchronous)
 
 
->TODO::Haben die Teams noch etwas, das sie besprochen haben wollen?
+>TODO: Haben die Teams noch etwas, das sie besprochen haben wollen?
