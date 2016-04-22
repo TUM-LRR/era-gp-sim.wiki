@@ -1,6 +1,6 @@
 # Protokolle der Arch-Gruppe  
 ## Protokoll vom 21.04.2016
-**Anwesend [goldsborough](https://github.com/goldsborough), [0xdelta](https://github.com/0xdelta), [ErikP0](https://github.com/ErikP0)**
+**Anwesend [goldsborough](https://github.com/goldsborough), [0xdelta](https://github.com/0xdelta), [ErikP0](https://github.com/ErikP0), [yuriyarabskyy](https://github.com/yuriyarabskyy)**
 
 Abgrenzung der Aufgaben von Parser und Architektur
 
