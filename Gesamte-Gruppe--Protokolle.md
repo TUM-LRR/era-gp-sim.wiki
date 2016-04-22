@@ -31,3 +31,37 @@ Außerdem haben wir uns erste Gedanken über den grundsätzlichen Aufbau und das
  - Die **GUI** passt sich entsprechend der Informationen aus der Architektur an und bietet Möglichkeiten zur Visualisierung der Programmausgabe an.
 
 > TODO: stimmt das alles so? Kann vielleicht einer aus dem jeweiligen Team noch ein paar Sachen schreiben, wenn demjenigen noch was einfällt.
+
+
+#Tagesordnung nächstes Treffen
+
+**Donnerstag 28.04.2016, 14:00 MEZ**
+
+**vor dem gewohnten Raum** 
+>TODO:: weiß jemand die Raumnummer auswendig?
+
+1. Bericht der Teams
+
+    a. Arch
+
+    b. (B)Parser
+
+    c. Core
+
+    d. Gui
+
+    e. Zeit für Diskussionen
+
+2. Gedanken zu Development Environment
+
+3. C++
+
+4. Besprechung der Schnittstellen zwischen den Teams
+
+5. Thread Aufbau
+    * Threading-Libraries, sonst manuell implementieren (Scheduler-Thread mit Queues, Fehlerbehandlung, etc.)
+        * Boost (für unterbrechbare Threads, etc.)
+        * [Asynchnonous](https://github.com/henry-ch/asynchronous)
+
+
+>TODO::Haben die Teams noch etwas, das sie besprochen haben wollen?
