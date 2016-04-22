@@ -2,7 +2,7 @@
 
 ## 20.04.2016 - 10:00
 
-**Anwesend:** [ProfPille](https://github.com/ProfPille), [janschopohl](https://github.com/janschopohl), [TobiasHoll](https://github.com/TobiasHoll)
+**Anwesend:** [@ProfPille](https://github.com/ProfPille), [@janschopohl](https://github.com/janschopohl), [@TobiasHoll](https://github.com/TobiasHoll)
 
 - Threading
   - Threading-Libraries (→ Besprechung mit Rest der Gruppe)
