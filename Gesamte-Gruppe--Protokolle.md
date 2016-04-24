@@ -55,9 +55,11 @@ Außerdem haben wir uns erste Gedanken über den grundsätzlichen Aufbau und das
 
 3. C++
 
-4. Besprechung der Schnittstellen zwischen den Teams
+4. Umgang mit Makros/Präprozessoren
 
-5. Thread Aufbau
+5. Besprechung der Schnittstellen zwischen den Teams
+
+6. Thread Aufbau
     * Threading-Libraries, sonst manuell implementieren (Scheduler-Thread mit Queues, Fehlerbehandlung, etc.)
         * Boost (für unterbrechbare Threads, etc.)
         * [Asynchnonous](https://github.com/henry-ch/asynchronous)
