@@ -125,13 +125,3 @@ Zur gründlichen Besprechung aller Schnittstellen zwischen verbundenen Komponent
 1. Core + Architektur, bzgl. des Zugriffs auf Speicher, Register, Befehlszähler usw.
 2. Parser + GUI bzgl. Fehlerbehandlung
 3. GUI + Core bzgl. deren Schnittstelle
-
-* Allgemeine Drei-Addressform Syntax als Intermediate Representation (IR)
-* Validierung, Knoten validate(), Knoten haben Information
-* Frontend (Macros, Befehle bleiben gleich)
-* Backend
-* Interface fuer Speichermodell, Register, Speicher, Statusregister sind da drin, Befehlszaehler setten/getten
-
-Arch + Core
-Parser + GUI
-GUI + Core
