@@ -49,3 +49,20 @@ Qt Quick -> ja
 
 - Snapshot von Daten
 - Speichern in einer Projektdatei (Registerzustände, Speicher)
+
+## 04. Mai 2016 – 10:00 Uhr
+
+Raum: 02.07.011B
+
+Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@ERA-Andi](https://github.com/ERA-Andi), [kreudom](https://github.com/kreudom), [DXIS](https://github.com/DXIS)
+
+* Diskussion über die Notwendigkeit einer Frontend/Backend-Aufteilung des Parsers mit Zwischenrepräsentation
+	1.  Frontend des Parsers: Umwandlung des Architektur- und Dialekt-abhängigen Codes in eines Architektur-abhängige, Dialekt-unabhängige Code-Form.
+	2. Backend des Parsers: Umwandlung des Architektur-abhängigen Codes in einen Syntaxbaum.
+	3. Architektur: Ausführung des Syntaxbaums.
+* Synatx-Highlighting: Parser erhält Keyword-Liste von Architektur; Parser verwendet diese Keywords um Regex-Ausdrücke zu erstellen, die Dialekt-spezifische Zeichen miteinbezieht (bspw. "$", "%").
+* Überlegung über Notwendigkeit einer expliziten Trennung von Data- und Text-Segmenten des Codes. Wie sollen Befehle der Art db, dd, rb etc. gehandhabt werden? 
+	* Idee: Visuelle Aufteilung der Ausführung in Übersetzungsphase, bei der db, dd etc. ausgeführt wird, und Ausführungsphase, bei der die echten Befehle ausgeführt werden. Sollte bei Gesamttreffen besprochen werden.
+* Keine Ersetzungs-Direktiven. Allgemein eine Beschränkung der verfügbaren Präprozessor-Direktiven
+* GUI benötigt Marken und Syntaxfehler
+* Highlighting von Zeilen im Speicher, die in Registern referenziert werden
