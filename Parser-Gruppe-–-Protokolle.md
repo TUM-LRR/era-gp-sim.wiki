@@ -29,3 +29,33 @@ movb $0x12, %al ;AT&T
 mov al, 0x12 ;Intel
 ;d.h. Befehl und Operandenreihenfolge variieren
 ```
+
+## Treffen am 07. Mai 2016 – 18:00 bis 18:37 Uhr
+**Anwesend**: [@kreudom](www.github.com/kreudom), [@DXIS](www.github.com/DXIS)
+
+* Besprechen der UR-Syntax:
+ * Vorschläge:
+   1. Konvertieren des dialektabhängigen Textes in einen dialektunabhängigen String mit einfachem Format: Befehl, Ziel, Parameterliste
+   2. Folgende Konzeptzeichnung: ![Die Konzeptzeichnung](http://home.in.tum.de/~schnelle/era-gp-sim/UR.jpg)
+     * Modell #1 entspricht der vorgeschlagenen Textersetzung.
+     * Modell #2 geht schon ein bisschen weiter und fügt die Strings in eine Datenstruktur ein (da ja das Frontend für die Stringkonvertierung die einzelnen Bausteine erfassen muss, ist dies kein weit entfernter Schritt, gleich in die Zieldatenstruktur zu konvertieren).
+     * Modell #3 geht hier noch weiter: Da ja die Direktiven auf ein einheitliches Format gebracht werden müssen (also z.T. Befehlsnamen angepasst), kann man diese auch gleich in eine Klasse gießen (mit kleinen Verallgemeinerungen, z.B.: Konstanten fallen dabei unter Textersetzung, die auf die Domäne der Argumente beschränkt sind und werden dann mit dem Argument als ganzes ausgewertet). Die Direktiven können sich dann selber „ausführen“.
+     * Die konsequente Weiterentwicklung wäre dann Modell #4, sodass das Frontend noch eigene Direktiven definieren kann.
+     * Zwar ließen sich Schritte #2 und #3 auch im Backend realisieren, würden jedoch wahrscheinlich unnötig den Aufwand erhöhen.
+ * Einigung auf Methode #3 von Vorschlag 2 mit Erweiterung: Frontend soll bei Bedarf Befehle hinzufügen können (d.h. die Schnittstelle muss entsprechend allgemein gehalten werden)
+ * Dann 2-Pass-Transformation (wie in der Vorlesung gelernt):
+   1. Sammeln der Labels und Direktiven
+   2. Ausführen der Direktiven, Einsetzen von Makros und Konstanten, Argumente zu Syntaxbaum konvertieren, Daten in Speicher einfügen
+ * Am Ende: UR-artige Datenstrukturen (mit Datei, Zeile, Operation, Quellen, Ziele, keine Labels), mit der Änderung, dass keine Direktiven vorhanden sind und die Argumente als Syntaxbaum vorliegen, auf Nachfrage werden Operationen an die Architektur weitergegeben 
+* Schnittstellenbesprechung (Use Case-Diagramm, anyone? ^^): Core fragt an, ...
+ * ... wenn der Text geparsed werden soll:
+   * Entweder Übergabe des gesamten Textes als `std::string`
+   * oder nur Übergabe der Änderungen in einem noch nicht definierten Format, die veränderten Zeilen werden dann durch Front- und Backend geschickt 
+ * ... falls die Architektur einen Befehl benötigt
+ * ... wenn die GUI das Syntax-Highlighting erfragt
+   * dazu sind natürlich die Befehle von der Architektur nötig, die wir entweder erfragen oder uns übergeben werden
+   * das Frontend erstellt damit die Regexes und gibt diese an die GUI weiter
+   * die Regexes sind dabei vorerst nur Strings nach der Qt-Regex-Syntax.
+ * ... wenn die GUI nach Fehlern im Parsen fragt (evtl. als Rückgabewert von erstem Aufzählungspunkt): Dank Zwischendarstellung/UR genaue Zeilen- und Dateiangaben möglich  
+* Für das nächste Treffen: Besprechen, wie Speicher beim Core reserviert werden kann
+* Nächstes Treffen der Parser am Mittwoch, 10:00 Uhr: Thema v.a. das zu schreibende Dokument, eventuell schon bis dahin mind. ein paar Passagen vorbereiten! 
