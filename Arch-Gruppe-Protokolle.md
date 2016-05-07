@@ -26,7 +26,7 @@ Nachfolgende Typen werden alle rekursiv vom Befehlstypen mit getValue() aufgeruf
   * Kindknoten rechnet seinen Wert aus (_braucht Core-Referenz, z.B. für Speicherzugriffe/Register_)
   * Befehlsknoten interpretiert die Rückgabewerte entsprechend des Opcodes, den er repräsentiert (z.B Wert1=Zielregister, Wert2=Summenoperand1, Wert2=Summenoperand2) und führt evtl. Speicherzugriff aus
 
-# 02.05.2016 Hangout
+## 02.05.2016 Hangout
 
 Es wurden Themen zur grundlegenden Architektur der Parser- bzw. Architekturgruppe, sowie zu den Schnittstellen zwischen diesen besprochen.
 
@@ -125,3 +125,7 @@ Zur gründlichen Besprechung aller Schnittstellen zwischen verbundenen Komponent
 1. Core + Architektur, bzgl. des Zugriffs auf Speicher, Register, Befehlszähler usw.
 2. Parser + GUI bzgl. Fehlerbehandlung
 3. GUI + Core bzgl. deren Schnittstelle
+
+## 07.05.2016 Hangout
+
+Hangout mit Core Gruppe. [Protokoll hier](https://github.com/TUM-LRR/era-gp-sim/wiki/Core-Gruppe-%E2%80%93-Protokolle).
