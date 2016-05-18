@@ -74,8 +74,6 @@ Raum 01.03.35A
 
 Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl)
 
-## Besprechung am 18.05.2016
-
 * Makros
   * Makros sollen grundsätzlich unterstützt werden
   * Makros werden an beliebiger Stelle im Code definiert und können mehrmals an anderer Stelle aufgerufen werden
