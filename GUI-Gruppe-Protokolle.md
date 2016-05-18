@@ -67,3 +67,20 @@ Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://githu
 * __Präprozessor-Direktiven:__ Keine Ersetzungs-Direktiven. Allgemein eine Beschränkung der verfügbaren Präprozessor-Direktiven
 * GUI benötigt __Marken__ und __Syntaxfehler__
 * __Highlighting__ von Zeilen im Speicher, die in Registern referenziert werden
+
+## 18. Mai 2016 - 10:30 Uhr
+
+Raum 01.03.35A
+
+Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl)
+
+## Besprechung am 18.05.2016
+
+* Makros
+  * Makros sollen grundsätzlich unterstützt werden
+  * Makros werden an beliebiger Stelle im Code definiert und können mehrmals an anderer Stelle aufgerufen werden
+  * Visuell wird ein Makroaufruf als einzelne Zeile dargestellt, die bei Bedarf vom User aufgeklappt werden kann, wodurch die Makrodefinition in-place eingeblendet wird. Dies ermöglicht u.a. die schrittweise Ausführung des Codes.
+  * Die Zeilennummern sollen außerhalb des erweiterten Makroaufrufs sequentiell bleiben. Um Instruktionen innerhalb des erweiterten Makroaufrufs referenzieren zu können, soll ein Sub-Zeilenraum definiert werden
+  * Beispiel: Ein Aufruf eines 10-zeiligen Makros in Zeile 5 erzeugt einen Sub-Zeilenraum von 5.1, 5.2, ..., 5.10.
+  * Der Vorteil von Sub-Zeilenräumen ist die Möglichkeit Instruktionen innerhalb eines erweiterten Makroaufrufs zu referenzieren, während gleichzeitig der äußere Zeilenraum sequentiell bleibt und sich außerdem nicht bei Änderungen der Makrodefinition verschiebt.
+  * Intern werden Makroaufrufe vom Parser erkannt und mit der Makrodefinition verknüpft. Die Kombination von Makrodefinition und zugehörigen Zeilennummern wird an die GUI weitergeleitet.
