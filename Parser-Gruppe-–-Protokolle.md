@@ -2,7 +2,7 @@
 
 ## 20.04.2016 – 10:00 Uhr
 
-**Anwesend**: [kreudom](https://github.com/kreudom), [DXIS](https://github.com/DXIS)
+**Anwesend**: [@kreudom](https://github.com/kreudom), [@DXIS](https://github.com/DXIS)
 
 * [Parser-Generatoren](https://en.wikipedia.org/wiki/Comparison_of_parser_generators),
 vereinfacht eventuell Bauen von Parsern/Präprozessoren usw.
@@ -58,4 +58,31 @@ mov al, 0x12 ;Intel
    * die Regexes sind dabei vorerst nur Strings nach der Qt-Regex-Syntax.
  * ... wenn die GUI nach Fehlern im Parsen fragt (evtl. als Rückgabewert von erstem Aufzählungspunkt): Dank Zwischendarstellung/UR genaue Zeilen- und Dateiangaben möglich  
 * Für das nächste Treffen: Besprechen, wie Speicher beim Core reserviert werden kann
-* Nächstes Treffen der Parser am Mittwoch, 10:00 Uhr: Thema v.a. das zu schreibende Dokument, eventuell schon bis dahin mind. ein paar Passagen vorbereiten! 
+* Nächstes Treffen der Parser am Mittwoch, 10:00 Uhr: Thema v.a. das zu schreibende Dokument, eventuell schon bis dahin mind. ein paar Passagen vorbereiten!
+
+
+# 11. Mai 2016 – 10:17 bis 10:17 Uhr
+**Anwesend**: [@kreudom](www.github.com/kreudom), [@DXIS](www.github.com/DXIS)
+* Nichts zu besprechen! :(
+* Wir haben beschlossen, in Anbetracht unserer verfügbaren (personellen) Ressourcen (genau 2 Leute), `boost::spirit` als Parser-Generator zu bevorzugen, sind aber auch nicht davon abhängig
+
+
+# 18. Mai 2016 – 10:20 bis 10:31 Uhr
+**Anwesend**: [@kreudom](www.github.com/kreudom), [@DXIS](www.github.com/DXIS)
+
+**Thema**: Dokumentation – Teil der Parser
+* Generell: Endzustand beschreiben, höchstens kurz auf Zwischenentwicklungen eingehen, dann aber mit Verweis, dass diese verworfen wurden und Gründe angeben
+* Zu berücksichtigende Punkte:
+ * Funktionalität:
+   * Weshalb ein separates Parser-Modul?
+   * Was soll es als Funktion erfüllen? (hier noch keine implementierungsspezifischen Details, nur Schnittstelle beschreiben)
+ * Umsetzung/Aufbau:
+   * Wie ist der Parser strukturiert?
+   * Wie wollen wir die Funktionalität umsetzen?
+   * Wie wird mit Labels verfahren?
+   * Was macht der Syntaxbaum (evtl. nur kurz erwähnen, evtl. mit Architektur absprechen)?
+   * Warum `boost::spirit`? _(evtl. zu Abhängigkeiten verschieben)_
+ * _(evtl.)_ Abhängigkeiten:
+   * Mit welchen Modulen kommuniziert der Core?
+   * _(evtl. hier `boost::spirit`-Diskussion)_
+* Plan für morgen: Jeder schreibt einen Draft (evtl. auf GitHUB veröffentlichen) für die Parser-Dokumentation, dann Vergleich und zuschicken
