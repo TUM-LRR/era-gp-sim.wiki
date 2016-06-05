@@ -85,7 +85,7 @@ Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://githu
 
 
 ## Hangout am 5.6.16
-Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl)
+Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@ERA-Andi](https://github.com/ERA-Andi)
 
 Wir helfen uns gegenseitig bei QML (einfach bei Slack im GUI-Channel)
 
