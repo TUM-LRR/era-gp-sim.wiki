@@ -82,3 +82,48 @@ Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://githu
   * Beispiel: Ein Aufruf eines 10-zeiligen Makros in Zeile 5 erzeugt einen Sub-Zeilenraum von 5.1, 5.2, ..., 5.10.
   * Der Vorteil von Sub-Zeilenräumen ist die Möglichkeit Instruktionen innerhalb eines erweiterten Makroaufrufs zu referenzieren, während gleichzeitig der äußere Zeilenraum sequentiell bleibt und sich außerdem nicht bei Änderungen der Makrodefinition verschiebt.
   * Intern werden Makroaufrufe vom Parser erkannt und mit der Makrodefinition verknüpft. Die Kombination von Makrodefinition und zugehörigen Zeilennummern wird an die GUI weitergeleitet.
+
+
+## Hangout am 5.6.16
+Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl)
+
+Wir helfen uns gegenseitig bei QML (einfach bei Slack im GUI-Channel)
+
+Unsere Aufgaben:
+ - Texteditor
+ - Speicherbereich
+ - Register
+ - Snapshotverwaltung
+ - Modul für spezialisierte Ausgabe:
+    - 7-Segment
+    - Display
+    - LightStrip
+ - ModulContainer  
+ - Hilfe in Tooltips
+ - Dummy Hilfe Modul
+ - Menubar
+ - Symbolleiste
+
+
+ - Neues Projekt -> kleines Popupfenster mit Einstellungen (Speichergröße, Architektur, Pfad)
+ - Tabbar mit den Projekten ganz nach oben
+ - Fenster mit Projektdateien wird zum Anzeigen der Snapshots verwendet
+
+#### Zuteilung:
+
+ - Fenstermanagement und Container und Toolbar: zusammen
+ - Register: Felix
+ - Editor: Jan
+ - Speicherbereich: Andi
+ - Snapshot, Dummy für spez. Ausgabe: Sabine
+
+#### konkrete Aufgaben:
+
+ - Editor: Syntaxhighlighter, Zeilennummern, Hervorhebung aktueller Zeile, Prototyp für Fehlermeldungen
+ - Register: Anzeige von Registerinhalten, Aufklappen von Unterregistern, Dropdown-Liste für Zahlenformate
+ - Speicher: Tabelarische Anzeige der Speicheraddressen und Speicherinhalten, Bedienelemente für Speicherformate
+ - Snapshot: Liste von Snapshots, Snapshot-Objekte mit Bedienelementen
+ - Dummy für Ausgabe: Dropdown-Liste
+ - Container: Modulmanagement, Anzeige der verschiedenen Modulmanagement
+ - Toolbar: Buttons
+ - Menubar: Prototyp
