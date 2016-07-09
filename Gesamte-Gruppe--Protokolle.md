@@ -1,6 +1,89 @@
 # Protokolle bei Treffen der gesamten Gruppe
 
 
+##Protokoll vom 6.7.2016
+###Allgemeines Treffen zur Besprechung der bisherigen Arbeit
+
+Anwesend: alle; Protokoll: [ERA-Andi](https://github.com/ERA-Andi)
+
+### Architektur
+[goldsborough](https://github.com/goldsborough): Arbeit am Architekturprojekt.
+Modell zur allgemeinen Beschreibung der Architektur. 
+Architektur besteht aus extensions, die wieder aus units bestehen.
+Ein Unit ist dabei zB ein Register. Subkomponenten möglich.
+Außerdem zur Architektur: instructions
+Zudem auch noch andere Informationen wie Endianess
+Definition der ISA: in einer seperaten Datei unter isa/riscv.isa in yaml mit Umwandlung zu json. Extensions einfach möglich (zB: 32bit zu 64bit)
+Auswahl in der GUI: welche Architektur und welche Extensions? Wird dann in der architecture-brewery erstellt.  
+[0xdelta](https://github.com/0xdelta): Abstrakter Syntaxbaum:
+Abstrakte Klasse: AbstractSyntaxTreeNode mit getValue() validate() und assemble()
+Verschiede Typen für TreeNodes im NodeType
+Viele TODOs bzw. Dummies. Sollte sich in den nächsten Monaten bessern, wenn die entsprechenden Klassen vom Core da sind.
+Es werden wahrscheinlich eineige Änderungen vorgenommen, da einige Sachen noch hard gecoded sind.  
+[yuriyarabskyy](https://github.com/yuriyarabskyy): Übersetzung von Befehlen in Bitstrings für den Hauptspeicher:
+Sechs verschiedene Instruktionsformate für RISC-V
+Noch keine Tests möglich, da die MemoryValues im Core noch nicht im Master sind.  
+[ErikP0](https://github.com/ErikP0): NodeFactory mit fünf Knotentypen -> 5 verschieden Factory Klassen (nur 3 davon in Benutzung)
+Zwei NodeFactories sind noch pseudo-Klassen, da ein paar Klassen vom Core fehlen
+Token wird auf Lambda gemaped.
+FactoryCollection deligiert spezifische Aufrufe auf die einzelnen Knotentypen
+
+### Core
+[TobiasHoll](https://github.com/TobiasHoll): grundlegendes Threading. Kommunikation über threadsichere Task-Queues für das gesamte Projekt (zB GUI->Core)  
+[janschopohl](https://github.com/janschopohl): TaskScheduler für die Task-Queues
+Zugriff immer nur über den Proxy, nie über den servant. Umwandlung per Makros  
+[ProfPille](https://github.com/ProfPille): Register, Speicher. Speicher als vector<bool>
+Probleme mit Vector<bool> => soll noch in char-Array umgewandelt werden.
+Fehler beim Kopieren der Registerwerte (Länge geht verloren). Diskussion: Warum müssen die Werte beim Lesen und Schreiben überhaupt kopiert werden? Muss genauer betrachtet werden. MemoryValue ist noch im Review, weswegen er noch nicht im Master ist. Interface sollte bald auf den Master, damit die anderen Teams weiterarbeiten können. Methoden zum Konvertieren in die verschiedenen Speicherformate müssen noch gemacht werden.
+Register sind über Strings identifizierbar. (umfangreiche) Tests sind gut, müssen aber noch korrigiert werden.
+Anmerkung: Clang-Format verwenden.
+Interfaces (va. für MemoryValue) sollte möglichst bald hochgeladen werden.
+Ziel: Alles funtionsfähig. Danach die Integer-Arithmetik
+
+### Parser
+[DXIS](https://github.com/DXIS): Alle Features schon im Master. Zwischenformrepräsentation wird in Endrepräsentation transformiert.
+Operationen spalten sich auf in Direktiven und Maschineninstruktionen.
+Jede Operation hat eine Methode execute() zum Verarbeiten. Kompilierstatus enthält alle aufgetretenen Fehlermeldungen. Symboltabelle enthält alle Konstanten.
+Sogar zyklische Konstantendefinitionen sind beachtet mit einer maximalen Rekursionstiefe.
+Überprüfung der Symbole auf valide Namenskonvention und doppelte Definition. Ersetzung der Symbole mit Beachtung der Änderungen. Idee: Interpretation als Graph und dann auf zyklen Prüfen?
+Argumente sind in Quelle und Ziel unterteilt. 
+Wie geht es weiter: Generierung des Syntaxbaums. (evtl: Shunting-Yard Algorithmus statt Parser-Generator)  
+[kreudom](https://github.com/kreudom): Parsen der Eingabe. Schnittstelle zur GUI
+nächster Schritt: Parsen
+
+### GUI
+[janschopohl](https://github.com/janschopohl): Editor mit Syntaxhighlighting und Zooming. Fehler können angzeigt werden. Zooming musste manuell gemacht werden.
+Syntaxhighlighting: Liste mit Keywords + Art des Highlightings in einer KeywordRule-Struct.
+GUI wird auf dem Laptop gezeigt  
+[ERA-Andi](https://github.com/ERA-Andi): Memory-Component und NumericUpDown. Dynmaschine Anzahl an Speicherzellen (über Model geregelt). NumericUpDown als vollständig fertige und wiederverwendbare Komponente.  
+[FelixOpolka](https://github.com/FelixOpolka): Register mit Unterregistern über TreeModel in C++ mit RegisterData.  
+[sabrie28](https://github.com/sabrie28): SplitView zur dynamschinen Darstellung der Fensteraufteilung.
+Toolbar: hübsche Buttons und Icons von FelixOpolka.
+Menubar mit dem TabView für die verschiedenen Projekte.
+
+### Besprechung der vergangenen Ziele
+Alle Gruppen: zu großen Teilen erreicht. Wichtige Teile der Dokumentation zur Verwendung von Komponenten/Schnittstellen sollten aufgeschrieben werden.
+Parser: muss noch ein bisschen weiter Arbeiten
+Core: MemoryValue muss unbedingt bald fertig werden.
+
+### Besprechung des nächsten Monats
+Alle Ziele wie besprochen sollten erreichbar sein.
+
+### Anmerkungen zu Tests
+Keine Adminrechte für uns. Aber Marcel macht alles, was wir brauchen.
+Google-Tests im Tests Order läuft über cmake. Bei jedem commit werden die Tests online ausgeführt. Peter wird seinen Branch demnächst mergen; dort sind die Tests enthalten.
+Auf jeden Fall immer viele Tests schreiben.
+
+### Anmerkung zu Reviews
+ - Beim Review: Ausführen, testen, Clang-Format überprüfen.
+ - Dateinamen: Wörter durch '-' Trennen.
+ - Doxygen: kein '@' sonder einen '/' verwenden.
+ - Default-Konstruktoren gerne weglassen.
+ - includes relativ zum include-Ordner (mit Gänsefüßchen bei eigenen Dateien)
+
+
+
+
 
 ##Protokoll vom 02.06.2016
 
