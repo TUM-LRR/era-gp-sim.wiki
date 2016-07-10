@@ -127,3 +127,28 @@ Unsere Aufgaben:
  - Container: Modulmanagement, Anzeige der verschiedenen Modulmanagement
  - Toolbar: Buttons
  - Menubar: Prototyp
+
+
+## 10.07.2016
+
+### Window-Layout
+  * GUI-Repository aufräumen
+
+### Editor
+  * Beschränkung auf einzelne Editor-Instanz
+  * Probleme bei der Umsetzung von Hilfe-Tooltips.
+  * Lösungsvorschlag: Bei Änderung am Text Tooltips neu erstellen.
+
+### Schnittstellen
+  * Sprint: Schnittstellen für jede Komponente überlegen.
+  * Models für einzelne Komponenten über Facade zu einheitlichem Objekt zusammenfassen.
+  * Kommuniziert über öffentliche Schnittstelle mit Core.
+
+### Sprint-Aufgaben
+  * Branches aufräumen [Alle]
+  * GUI-Repository aufräumen [Sabine, Jan]
+  * Core-Schnittstellen für Komponenten entwerfen [Alle] => Mi, 10:00 Uhr
+  * QML-Models für Komponenten erstellen [Alle] => Planung erfolgt am Mi 13.07.2016 10:00 Uhr
+
+### Nächstes Treffen
+  * Mittwoch 13.07.2016 10:00 Uhr
