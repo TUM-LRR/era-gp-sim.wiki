@@ -3,7 +3,7 @@
 
 Raum: 01.08.022B
 
-Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@ERA-Andi](https://github.com/ERA-Andi)
+Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@Jibbow](https://github.com/Jibbow)
 
 
 Besprechung der grundlegenden Anforderungen an die GUI und die entsprechenden Schnittstellen und deren Umsetzungsstrategie.
@@ -55,7 +55,7 @@ Qt Quick -> ja
 
 Raum: 02.07.011B
 
-Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@ERA-Andi](https://github.com/ERA-Andi), [kreudom](https://github.com/kreudom), [DXIS](https://github.com/DXIS)
+Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@Jibbow](https://github.com/Jibbow), [kreudom](https://github.com/kreudom), [DXIS](https://github.com/DXIS)
 
 * Diskussion über die Notwendigkeit einer Frontend/Backend-Aufteilung des __Parsers__ mit Zwischenrepräsentation. Grundlegende Idee:
 	1.  Frontend des Parsers: Umwandlung des Architektur- und Dialekt-abhängigen Codes in eines Architektur-abhängige, Dialekt-unabhängige Code-Form.
@@ -85,7 +85,7 @@ Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://githu
 
 
 ## Hangout am 5.6.16
-Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@ERA-Andi](https://github.com/ERA-Andi)
+Anwesend: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@Jibbow](https://github.com/Jibbow)
 
 Wir helfen uns gegenseitig bei QML (einfach bei Slack im GUI-Channel)
 
