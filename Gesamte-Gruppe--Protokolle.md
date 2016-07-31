@@ -4,7 +4,7 @@
 ##Protokoll vom 6.7.2016
 ###Allgemeines Treffen zur Besprechung der bisherigen Arbeit
 
-Anwesend: alle; Protokoll: [ERA-Andi](https://github.com/ERA-Andi)
+Anwesend: alle; Protokoll: [Jibbow](https://github.com/Jibbow)
 
 ### Architektur
 [goldsborough](https://github.com/goldsborough): Arbeit am Architekturprojekt.
@@ -55,7 +55,7 @@ nächster Schritt: Parsen
 [janschopohl](https://github.com/janschopohl): Editor mit Syntaxhighlighting und Zooming. Fehler können angzeigt werden. Zooming musste manuell gemacht werden.
 Syntaxhighlighting: Liste mit Keywords + Art des Highlightings in einer KeywordRule-Struct.
 GUI wird auf dem Laptop gezeigt  
-[ERA-Andi](https://github.com/ERA-Andi): Memory-Component und NumericUpDown. Dynmaschine Anzahl an Speicherzellen (über Model geregelt). NumericUpDown als vollständig fertige und wiederverwendbare Komponente.  
+[Jibbow](https://github.com/Jibbow): Memory-Component und NumericUpDown. Dynmaschine Anzahl an Speicherzellen (über Model geregelt). NumericUpDown als vollständig fertige und wiederverwendbare Komponente.  
 [FelixOpolka](https://github.com/FelixOpolka): Register mit Unterregistern über TreeModel in C++ mit RegisterData.  
 [sabrie28](https://github.com/sabrie28): SplitView zur dynamschinen Darstellung der Fensteraufteilung.
 Toolbar: hübsche Buttons und Icons von FelixOpolka.
@@ -162,7 +162,7 @@ Dokumentation im Code ist sehr wichtig!
 
 ## 14.04.16, 16:15 Uhr
 
-**Anwesend**: [@goldsborough](https://github.com/goldsborough), [@0xdelta](https://github.com/0xdelta), [@yuriyarabskyy](https://github.com/yuriyarabskyy), [@ErikP0](https://github.com/ErikP0), [@DXIS](https://github.com/DXIS), [@kreudom](https://github.com/kreudom), [@TobiasHoll](https://github.com/TobiasHoll), [@ProfPille](https://github.com/ProfPille), [@janschopohl](https://github.com/janschopohl), [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@ERA-Andi](https://github.com/ERA-Andi)
+**Anwesend**: [@goldsborough](https://github.com/goldsborough), [@0xdelta](https://github.com/0xdelta), [@yuriyarabskyy](https://github.com/yuriyarabskyy), [@ErikP0](https://github.com/ErikP0), [@DXIS](https://github.com/DXIS), [@kreudom](https://github.com/kreudom), [@TobiasHoll](https://github.com/TobiasHoll), [@ProfPille](https://github.com/ProfPille), [@janschopohl](https://github.com/janschopohl), [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@Jibbow](https://github.com/Jibbow)
 
 ### Gruppenaufteilung
 
@@ -176,7 +176,7 @@ Mitglieder: [@DXIS](https://github.com/DXIS), [@kreudom](https://github.com/kreu
 Mitglieder: [@TobiasHoll](https://github.com/TobiasHoll), [@ProfPille](https://github.com/ProfPille), [@janschopohl](https://github.com/janschopohl)
 
 - Das "GUI"-Team, das für die Oberfläche und die Nutzerinteraktion zuständig ist.  
-Mitglieder: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@ERA-Andi](https://github.com/ERA-Andi)
+Mitglieder: [@sabrie28](https://github.com/sabrie28), [@FelixOpolka](https://github.com/FelixOpolka), [@janschopohl](https://github.com/janschopohl), [@Jibbow](https://github.com/Jibbow)
 
 > TODO: Sollen hier auch die echten Namen stehen?
 
