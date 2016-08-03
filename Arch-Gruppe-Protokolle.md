@@ -129,3 +129,22 @@ Zur gründlichen Besprechung aller Schnittstellen zwischen verbundenen Komponent
 ## 07.05.2016 Hangout
 
 Hangout mit Core Gruppe. [Protokoll hier](https://github.com/TUM-LRR/era-gp-sim/wiki/Core-Gruppe-%E2%80%93-Protokolle).
+
+## 3.8.2016 Sprint Planning
+**Anwesend [goldsborough](https://github.com/goldsborough), [0xdelta](https://github.com/0xdelta), [ErikP0](https://github.com/ErikP0), [yuriyarabskyy](https://github.com/yuriyarabskyy)**
+
+Aufgaben für den Sommerblock/kommmenden Sprint bis 31. August 2016 (in zeitlicher Abfolge):
+
+* Floating Point (Peter)
+* Befehle integrieren (Erik)
+* Fehlermeldungen (Lukas)
+* Assemblierer integrieren (Yuri)
+* Assemblierer testen (Yuri)
+* Mul/Div (Erik)
+* Assemblierer von Floating Point (Yuri)
+* Spezielle 64 Bit Befehle (Erik)
+
+Wenn Speichermodell von Core fertig:
+
+* Branch/Jump Instructions (Peter)
+* Load/Store AUIPC/LUI (Lukas)
