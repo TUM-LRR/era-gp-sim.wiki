@@ -55,7 +55,7 @@ Integer Register-Register Operations.
 
 Jump And link (or unconditional jumps).
 
-* **JAL dest, offset** ; Offset is 20 bit (signed) and interpreted as a multiples of 2 bytes. So offset*2 is added to the pc. The address of the instruction following after the jump is stored in dest.
+* **JAL dest, offset** ; Offset is 20 bit (signed) and interpreted as a multiples of 2 bytes. So offset\*2 is added to the pc. The address of the instruction following after the jump is stored in dest.
 
 #### JALR
 
