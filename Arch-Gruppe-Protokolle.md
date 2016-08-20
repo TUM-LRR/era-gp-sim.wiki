@@ -148,3 +148,18 @@ Wenn Speichermodell von Core fertig:
 
 * Branch/Jump Instructions (Peter)
 * Load/Store AUIPC/LUI (Lukas)
+
+## 20.08.2016
+
+* Erik will Conversions von Tobias reinmergen.
+* Fehlermeldungen laeuft gut
+* Instruction Format soll in die Architektur Definition
+* Assemblierung auf gutem Weg, bald in Review.
+* Mul/Div etwas obskur in Spezifikation definiert, aber laeuft.
+* Peter macht MemoryAccess + Branch/Jump
+* Lukas macht Load/Store
+* Lukas/Peter teilen sich 64 Bit Befehle auf
+* Yuriy macht Floating Point Assemblierung
+* Lukas merged ValidationResult
+
+* Next Sprint: 5.9.2016
