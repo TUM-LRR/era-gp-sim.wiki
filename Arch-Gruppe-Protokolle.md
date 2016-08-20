@@ -158,7 +158,7 @@ Wenn Speichermodell von Core fertig:
 * Mul/Div etwas obskur in Spezifikation definiert, aber laeuft.
 * Peter macht MemoryAccess + Branch/Jump
 * Lukas macht Load/Store
-* Lukas/Peter teilen sich 64 Bit Befehle auf
+* Lukas/Peter teilen sich 64 Bit Befehle auf ("w" Befehle, die mit Mul/Div zusammenhängen macht Erik)
 * Yuriy macht Floating Point Assemblierung
 * Lukas merged ValidationResult
 
