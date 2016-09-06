@@ -88,7 +88,7 @@ Loads copy from memory in register. The address is obtained by adding base + off
 
 #### STORE
 
-Loads copy from register and write into memory. The address is obtained by adding base + offset (12 bit).
+Stores copy from register and write into memory. The address is obtained by adding base + offset (12 bit).
 
 * **SW base, src, offset** ; 32 bits
 * **SH base, src, offset** ; lower 16 bits of src
