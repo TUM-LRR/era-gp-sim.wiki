@@ -119,6 +119,6 @@ Have a look at the RISC V specification for the semantics of division by zero/ov
 #### Special RV64I Instructions
 
 * **ADDIW dest, src, imm** ; Sign extend 12 bit immediate, adds it to src, takes the lower 32 bits and sign extends that to 64 bits, which are then written into dest
-* **{SLLIW,SRLI,SRAIW} dest, src, imm** ; Logical/Arithmetic shifts lower 32 bits by amount given by immediate. The upper 32 bits are set to 0 (not exactly described by RISC V specification, but that makes the most sense).
+* **{SLLIW,SRLIW,SRAIW} dest, src, imm** ; Logical/Arithmetic shifts lower 32 bits by amount given by immediate. The upper 32 bits are set to 0 (not exactly described by RISC V specification, but that makes the most sense).
 * **{ADDW, SUBW} dest, src1, src2** ; Addition/Subtraction of two registers, operates on lower 32 bits and sign extends the result to 64 bits, which are then written into dest
 * **{SLLW, SRLW, SRAW} dest, src, shiftAmount** ; Logical/Arithmetic as described above, but shift amount is specified by register
