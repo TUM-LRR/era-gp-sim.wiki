@@ -1,5 +1,88 @@
 # Protokolle bei Treffen der gesamten Gruppe
 
+## Protokoll vom 18.10.
+#### Treffen mit der Übungsleitung
+Anwesend: alle, bis auf Peter und Tobias, Protokoll: [Jibbow](https://github.com/Jibbow)
+
+## Status Quo: Vergleich des Projektplans mit dem aktuellen Fortschritt
+
+### Arch:
+Befehlssatz komplett; auch mit Multiplikation und Division und getestet. Außerdem Assemblierung in Binärdarstellung fertig.
+
+### Parser:
+etwas im Verzug, da der Speicherzugriff lange Zeit nicht verfügbar war. Oktober muss deshalb als Puffermonat genutzt werden
+
+### Core:
+GUI wird gerade mit dem Core integriert. Parsen sollte theoretisch möglich sein; allerdings verhindert dies ein Bug.
+Auch der Memory sollte in den nächsten Tagen integriert werden.
+
+### GUI:
+Generell sehr weit, allerdings müssen die Register und der Speicher noch komplett angebunden werden.
+
+Die letzten 5 Tage wurde die Integration der Programmteile vollzogen; allerdings gab es dabei einige Probleme.
+Außerdem sind auf dem Master bisher alle Tests (lauffähig) und alle Teile, bis auf die GUI
+
+##Präsentation der GUI:
+neu ist der Startscreen zum Auswählen der Architektur und des Parsers für das Projekt. Die Werte sind dabei dynamisch als JSON hinterlegt.
+
+##Wann können wir erwarten, dass der Master kompiliert und läuft?
+in zwei Wochen!
+Schnittstelle zwischen Core und GUI muss noch verbunden werden. Ansonsten funktioniert die GUI und der Core einzeln. Callbacks existieren schon, aber müssen noch korrekt aufgerufen werden.
+
+## Was ist an Fehlerkorrekturarbeiten zu erwarten?
+
+Von der GUI aus sollen noch die verschiedenen Ausgabemodule erstellt werden.
+Außerdem noch Themes. Beides allerdings sollte als Feature gezählt werden.
+Der Fokus liegt in den nächsten zwei Wochen auf dem Fertigstellen der Basisfunktionalität.
+
+
+## Besprechung der weiteren Ziele im Oktober:
+
+### Arch:
+Floating Point Befehlssatz wird zeitlich schwierig. BigInt wird wahrscheinlich zu komplex; Entscheidung gegen BigInt, da 128bit von RISCV nur am Rande erwähnt wird.
+Entscheidung erst einmal gegen die Allgemeinheit und für konkretere Implementierungen, da sie in den Anfangszeiten sehr viel Zeit gekostet haben. (dazu zählen variable Bytegrößen und RISCV Extensions). Somit: Unterstützung der Integration der GUI und Code-Refactoring. Evtl. Hilfe bei den Snapshots eines Projekts.
+
+### Core:
+Speichern der Snapshots, da direkte Serialisierung der Daten einfach möglich. Fokus auf Lauffähigkeit des Programms. Dann Serialisierung des Projekts (Daniel).
+
+### Parser:
+wird mit den gestellten Aufgaben (Direktiven) fertig. Unterstützung der anderen Teams.
+
+### GUI:
+Serialisierung mit dem Core. Ausgabeanzeigen machen. Bisheriges Problem: von der GUI steht schon viel, aber die API-Aufrufe müssen noch vereint und vervollständigt werden.
+
+
+## Ausblick auf November:
+
+### GUI: Ausgabemodule werden sich bis in den November ziehen.
+Mindestens die gleichen Ausgabemodulen wie bei Jasmin. Mehr sind aber besser.
+
+Zusätzliche Architektur sollte aus Zeitgründen fallen gelassen werden.
+Fließkommarechnung ist ein nice-to-have. Aber die Lauffähigkeit und Korrektheit hat deutlich Vorrang.
+"Jasminsleep" und weitere eigene Befehle sind gern gewünscht; hängt aber von dem Fortschritt des Projekts ab.
+Tasteninput sollte möglich sein (auf eigenen Befehlen, da eine "echte" Tastatur zu kompliziert werden) -> wird von der Architektur umgesetzt, evtl. Tasten in der GUI.  
+Aber es sollte auf den Zeitplan geachtet werden.
+Eigener Befehl, damit man programmatisch einen "Fehlerdialog" in der GUI anzeigen kann.
+Auf jeden Fall soll eine Interaktion mit dem laufenden Programm möglich sein.
+
+## Organisatorisches:
+Tobias fehlt grundlos seit dem Urlaub.
+Yuri hat zur Zeit viel zu tun und fällt vielleicht weg.
+Abschlussbericht Ende Januar (letzte Januarwoche)
+Somit fällt das Schreiben des Abschlussberichts und das Vorbereiten der Präsentation auf Januar.
+Projektdokumentation, Projektleiderdokumentation und Anwenderdokumentation (sollte Umfangreich sein, Beispielprogramme, Fehlermeldungen beschreiben)
+Dezember: bughunting
+Im November sollten die letzten Features implementiert werden. Danach Freeze! Prioritäten siehe weiter oben.
+
+#### Namensvorschläge: Pain, Intaqt, Plasmin
+
+Pseudoinstruktionen in RISCV? call, jump, branch-Instruktionen...
+Hierbei werden mehrere kleine Instruktionen kombiniert, damit die anderen richtig funktionieren.
+live-Ersetzung im Editor? Anzeige von zwei Befehlen für den Nutzer? Oder so wie ein Makro umsetzen?
+
+
+noch 6 Wochen zum Arbeiten!
+
 
 ##Protokoll vom 6.7.2016
 ###Allgemeines Treffen zur Besprechung der bisherigen Arbeit
