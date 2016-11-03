@@ -2,7 +2,6 @@
 
 * Memory: Verstellbares Format [1]
 * Memory: Farben anpassen [o]
-* Memory: Zoomen
 * Memory: Context-Spalte [o]
 * Memory: Zoomen [3]
 * Register: Daten über Roles verteilen
