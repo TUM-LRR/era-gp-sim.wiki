@@ -1,3 +1,35 @@
+# TODO
+
+* Memory: Verstellbares Format [1]
+* Memory: Farben anpassen [o]
+* Memory: Zoomen
+* Memory: Context-Spalte [o]
+* Memory: Zoomen [3]
+* Register: Daten über Roles verteilen
+* Register: Neue Input-Masken
+* Register: Buttons für globale Einstellungen
+* Register: Zoomen [3]
+* Register: Als Speicheradresse interpretieren [3]
+* Register: Neue Beschriftung [o]
+* Register: Geändertes Register hervorheben [2]
+* Editor: Neue Fehlermeldungen
+* Editor: Makros -> Felix [1]
+  * CORE: Methode für Makroinformationen
+* Editor: Fehlerzeile [o]
+* Editor: Extraspalte für Breakpoints und Makros
+* Output: Sevensegment
+* Output: Text Console
+* Output: Display
+* Output: Buttons
+* General: QML Key Codes to ASCII
+* General: Hilfefenster [1]
+  * CORE: Methode für Hilfeinformationen
+* Snapshots: Snapshots laden/speichern
+* General: Textfile laden/speichern
+* General: Settings ()
+* General: Anfangspositionen der Module
+
+
 # Protokolle
 ## Datum: 28.04.2016 --- 12:00 - 14:00 Uhr
 
