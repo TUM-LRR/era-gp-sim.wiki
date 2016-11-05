@@ -23,8 +23,8 @@
 * General: QML Key Codes to ASCII
 * General: Hilfefenster [1]
   * CORE: Methode für Hilfeinformationen
-* Snapshots: Snapshots laden/speichern
-* General: Textfile laden/speichern
+* Snapshots: Snapshots laden/speichern [1]
+* General: Textfile laden/speichern [1]
 * General: Settings ()
 * General: Anfangspositionen der Module
 * General: Übersetzung
