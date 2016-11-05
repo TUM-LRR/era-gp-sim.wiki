@@ -16,7 +16,7 @@
   * CORE: Methode für Makroinformationen
 * Editor: Fehlerzeile [o]
 * Editor: Extraspalte für Breakpoints und Makros
-* Output: Sevensegment
+* Output: Sevensegment -> In Progress ([@FelixOpolka](https://github.com/FelixOpolka))
 * Output: Text Console
 * Output: Display
 * Output: Buttons
