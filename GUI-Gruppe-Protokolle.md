@@ -18,7 +18,7 @@
 * Editor: Extraspalte für Breakpoints und Makros
 * Output: Sevensegment -> In Progress ([@FelixOpolka](https://github.com/FelixOpolka))
 * Output: Text Console [1] -> ([@sabrie28](https://github.com/sabrie28))
-* Output: Display [1]
+* Output: Display [1] -> ([@ProfPille](https://github.com/ProfPille))
 * Output: Buttons [1] -> ([@sabrie28](https://github.com/sabrie28))
 * General: QML Key Codes to ASCII
 * General: Hilfefenster [1]
