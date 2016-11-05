@@ -4,15 +4,15 @@
 * Memory: Farben anpassen [o]
 * Memory: Context-Spalte [o]
 * Memory: Zoomen [3]
-* Register: Daten über Roles verteilen -> In Progress (@FelixOpolka)
-* Register: Neue Input-Masken -> In Progress (@FelixOpolka)
+* Register: Daten über Roles verteilen -> In Progress ([@FelixOpolka](https://github.com/FelixOpolka))
+* Register: Neue Input-Masken -> In Progress ([@FelixOpolka](https://github.com/FelixOpolka))
 * Register: Buttons für globale Einstellungen
 * Register: Zoomen [3]
 * Register: Als Speicheradresse interpretieren [3]
 * Register: Neue Beschriftung [o]
 * Register: Geändertes Register hervorheben [2]
 * Editor: Neue Fehlermeldungen
-* Editor: Makros -> In Progress (@FelixOpolka) [1]
+* Editor: Makros -> In Progress ([@FelixOpolka](https://github.com/FelixOpolka)) [1]
   * CORE: Methode für Makroinformationen
 * Editor: Fehlerzeile [o]
 * Editor: Extraspalte für Breakpoints und Makros
@@ -27,6 +27,7 @@
 * General: Textfile laden/speichern
 * General: Settings ()
 * General: Anfangspositionen der Module
+* General: Übersetzung
 
 
 # Protokolle
