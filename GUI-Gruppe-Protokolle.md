@@ -1,8 +1,8 @@
 # TODO
 
-* Memory: Verstellbares Format [1]
-* Memory: Farben anpassen [o]
-* Memory: Context-Spalte [o]
+* Memory: Verstellbares Format [1] -> ([@Jibbow](https://github.com/Jibbow))
+* Memory: Farben anpassen [3]
+* Memory: Context-Spalte [3]
 * Memory: Zoomen [3]
 * Register: Daten über Roles verteilen -> In Progress ([@FelixOpolka](https://github.com/FelixOpolka))
 * Register: Neue Input-Masken -> In Progress ([@FelixOpolka](https://github.com/FelixOpolka))
