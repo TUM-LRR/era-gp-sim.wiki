@@ -17,9 +17,9 @@
 * Editor: Fehlerzeile [o]
 * Editor: Extraspalte für Breakpoints und Makros
 * Output: Sevensegment -> In Progress ([@FelixOpolka](https://github.com/FelixOpolka))
-* Output: Text Console
-* Output: Display
-* Output: Buttons
+* Output: Text Console [1]
+* Output: Display [1]
+* Output: Buttons [1]
 * General: QML Key Codes to ASCII
 * General: Hilfefenster [1]
   * CORE: Methode für Hilfeinformationen
