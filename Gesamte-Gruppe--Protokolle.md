@@ -1,5 +1,53 @@
 # Protokolle bei Treffen der gesamten Gruppe
 
+## Protokoll vom 26.11.2016
+Protokoll: [Jibbow](https://github.com/Jibbow)
+
+Wie weit ist der Parser? 
+Parsen mit mehr als 3 Argumenten (behebt auch Bug mit Anführungszeichen und Komma)
+Makros wurden bearbeitet: beim Ausführen wird in die Makros gesprungen. Problem: build-in Makros (Pseudoinstruktionen) haben keine Zeilennummern.
+Lösung: Pseudoinstruktionen sollten vorher in einem extra Schritt übergeben werden. Somit kann das Problem mit dem Hineinspringen und den Zeilennummern behoben werden. Dann noch einige kleine Anpassungen im Editor.
+
+### Architektur: 
+ - sign representation 
+ - Pseudoinstruktionen sind im review
+ - Hilfetexte sind verfügbar über den Instruction-Knoten direkt für die GUI. Dazu muss die GUI direkt an die Knotenrepräsentation herankommen. Hilfetexte erst nach dem Parsen verfügbar. Es würde aber reichen nur eine Zeile zu parsen. Befehl muss nicht vollständig sein, aber die Hilfe kann trotzdem angezeigt werden.
+ - Vielleicht werden noch floating points implementiert. Im Moment werden die Instruktion Nodes dazu implementiert. Flag-Register in der GUI sollte dazu funktionieren. Die Hälfte der floating-point Instruktionen sind schon implementiert. Ein float parser existiert schon in Grundzügen, wird aber nicht verwendet.
+ - Bugfixes haben aber die höhere Priorität.
+ - Tobias könnte auch noch in der GUI helfen.
+
+Wir haben nicht mehr viel Zeit. Bis nach den Weihnachtsferien sollte alles fertig sein (inklusive Doku). Für floats soll nur die Grundlage geschaffen werden, werden aber wahrscheinlich nicht auf den master kommen. Dies kann zu einem späteren Zeitpunkt noch gemacht werden.
+Jeder darf für jeden reviews machen ;)
+
+### Core:
+ - Serialisierung ist fertig
+ - Text vom Editor kann gespeichert werden
+ - Snapshots ist fast fertig
+ - kleiner Bug. Fix dazu: callback für den Start der Ausführung eines Programms
+ - Fehlermeldung für das Schreiben in invalide Speicheradressen müssen noch gemacht werden (mit schon vorhandenem Runtime Error)
+
+### GUI:
+ - Output im review (mit Lightstrip). Fertig für den master. Danach können alle anderen Outputs in den review.
+ - issue Tooltip closed
+ - Pixel Display: Bild wird in C++ erzeugt und angezeigt. Es ist schwierig dafür auf einem boolean array zu arbeiten. Wunsch nach direktem Speicherzugriff.
+ - Memory: soweit alles in Ordnung. Aufgrund von Bugs in QML leider etwas verzögerter Fortschritt. Änderung auf enums statt strings für das Speichern der Repräsentation wird nach hinten gestellt. Farbige Speicherzellen fehlen noch.
+ - Frage nach Fortschritt von Konsole und Input
+ - Makros im Editor sehen gut aus; aber Syntax highlighting fehlt noch. Sollten bald ins review kommen.
+ - Fehler beim Speichern (gcc bug) -> Workaround
+ - Wie weit ist der Fortschritt bei den Mouse Inputs in der GUI?
+ - 7-Segment fertig
+ - Snapshot frontend fertig
+ - String formatting vom der Architektur muss noch gemacht werden
+ - Translator muss noch eingebunden werden (in C++)
+ - die offenen TODOs aus dem Wiki können auch noch von anderen abgearbeitet werden
+ - Snapshots müssen noch importierbar gemacht werden oder besser: einen bestimmten Ordner durchsuchen und alle laden.
+ - Speichern von gesamten Projekten. Snapshot + Sourcecode in einem Ordner (plattformunabhängiges erstellen von Dateien und Ordnern über Qt)
+ - Projektname am Anfang ist im Moment noch leer und kann leer gelassen werden
+ - stylesheets für die GUI sollten noch gemacht werden
+ 
+Mehr Kommunikation als im November. In den Weihnachtsferien muss der Bericht geschrieben werden. Innerhalb der Teams auch mehr Kommunikation
+
+
 ## Protokoll vom 18.10.
 #### Treffen mit der Übungsleitung
 Anwesend: alle, bis auf Peter und Tobias, Protokoll: [Jibbow](https://github.com/Jibbow)
