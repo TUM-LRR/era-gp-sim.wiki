@@ -1,5 +1,25 @@
 # Protokolle bei Treffen der gesamten Gruppe
 
+## Protokoll vom 15.12.2016
+Protokoll: @goldsborough
+
+# 15.12.2016
+
+* Architektur mehr oder weniger fertig.
+* `SignedRepresentation` sollte in die `Architecture` rein.
+* Lukas macht sein Feature fertig.
+
+* Daniel merged sein Feature (`hotfix/memory`) bald.
+* Wir sollten CoreDumps auf Travis einschalten, um die Queue zu beobachten.
+* Falls die Lockfree queue nicht loesbar ist, verwenden wir die `LockingQueue`.
+* Floats keine Priority.
+
+* Peter macht Stylesheets
+* GUI sollte die meisten Features bis naechste Woche schaffen.
+* Sabine uebernimmt Tobias Features.
+* Wir wollen noch vor den Weihnachtsferien ein Treffen mit der ÜL machen.
+
+
 ## Protokoll vom 26.11.2016
 Protokoll: [Jibbow](https://github.com/Jibbow)
 
