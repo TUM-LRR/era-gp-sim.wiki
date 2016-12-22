@@ -1,5 +1,34 @@
 # Protokolle bei Treffen der gesamten Gruppe
 
+## Protokoll vom 22.12.2016
+Protokoll: @FelixOpolka
+
+* Bugs/ Verbesserungsvorschläge:
+  * Rendering Mode von Hilfe
+  * Resizing des gesamten Fensters
+  * Labels statt Text
+  * NumericUpDown an System anpassen
+  * Farben bei Outputs/Inputs
+  * Einheitliche Schriftgrößen
+  * Schrift bei Memory zu klein
+  * Text-Felder Hintergrund verstecken
+  * Shortcuts einbauen
+  * Dauer vom Reset-Button
+  * Eingaben anpassen
+  * Konfiguration
+  * Projekt gesamt speichern
+  * Speicher 64bit ermöglichen
+  * GUI-Konsistenz
+
+* Abschlussformalitäten:
+  * Projektleiterbericht:
+  * Entwicklerdoku: Wie kann eine andere Gruppe das Projekt weiterführen. Wie ist es aufgebaut (von Architektur her). Allgemeine Beschreibung. Bspw. wie man x86 implementieren würde. Bspw. wie läuft das mit Sub-Registern. Adressierungsarten. An Beispielen erklären (bspw. Addition, etc.) Jeder soll Teile des Berichts schreiben (des gesamten Abschlussberichts = Alle 3 Teile).
+  * Anwenderdoku: 
+  * Präsentation Ende Januar (31.01) in dieser Woche
+  * TEX-Dokumentation
+  * Präsentation: Aus allen drei Sichten (Projektleiter, Entwickler, Anwender). Highlights aus Abschlussbericht. Demo. Hübsche Diagramme der Architektur. High Level. Evtl. nur 4 Leute (aus jeder Gruppe einer) vortragen, die anderen mehr. Termine Mo, Di, Französisch (ab 30./31.)
+
+
 ## Protokoll vom 15.12.2016
 Protokoll: @goldsborough
 
