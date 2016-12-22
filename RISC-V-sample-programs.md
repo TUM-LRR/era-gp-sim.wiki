@@ -138,5 +138,5 @@ change_case_end:
 jalr x0, x3, 0
 
 end:
-jal x0, start
+add x0, x0, x0
 ```
