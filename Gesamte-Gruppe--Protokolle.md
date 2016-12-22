@@ -26,7 +26,7 @@ Protokoll: @FelixOpolka
   * Anwenderdoku: 
   * Präsentation Ende Januar (31.01) in dieser Woche
   * TEX-Dokumentation
-  * Präsentation: Aus allen drei Sichten (Projektleiter, Entwickler, Anwender). Highlights aus Abschlussbericht. Demo. Hübsche Diagramme der Architektur. High Level. Evtl. nur 4 Leute (aus jeder Gruppe einer) vortragen, die anderen mehr. Termine Mo, Di, Französisch (ab 30./31.)
+  * Präsentation: Aus allen drei Sichten (Projektleiter, Entwickler, Anwender). Highlights aus Abschlussbericht. Demo. Hübsche Diagramme der Architektur. High Level. Evtl. nur 4 Leute (aus jeder Gruppe einer) vortragen, die anderen mehr. Termine Mo, Di.
 
 
 ## Protokoll vom 15.12.2016
