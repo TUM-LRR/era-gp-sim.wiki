@@ -1,5 +1,28 @@
 # Protokolle bei Treffen der gesamten Gruppe
 
+## Protokoll vom 29.12.2016
+Protokoll: @janschopohl
+
+- Entwicklerbericht: 
+   - Einführung 
+   - Anleitung zur Erweiterung (z.B. Erstellung von Architekturen)
+   - Beschreibung der Schnittstellen 
+   - Beschreibung der verschiedenen Module
+                   
+- Userdokumentation: 
+   - Konfiguration
+   - Programmfunktionen
+   - Erklärung von Fehlermeldungen, Warnungen und Hilfe
+
+- Zeitplan/Vorgehen: 
+   - Peter erstellt template
+   - TODO: Aufgabenaufteilung (innerhalb der Gruppe)
+   - erst Bericht schreiben, dann Präsentation daraus erstellen
+
+- Präsentation: 
+   - Repräsentant für jedes Modul
+   - Peter erstellt template
+
 ## Protokoll vom 22.12.2016
 Protokoll: @FelixOpolka
 
