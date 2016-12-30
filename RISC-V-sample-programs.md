@@ -140,3 +140,22 @@ jalr x0, x3, 0
 end:
 add x0, x0, x0
 ```
+# strcpy
+* RISC-V 32bit
+* Console (memory address: 128, mode: array-based)
+```
+.section data
+data: .byte "Some crazy long string to copy"
+.equ  to, 0x80
+
+.section text
+loop:
+lb x2, x1, data
+beq x0, x2, end
+sb x1, x2, to
+addi x1,x1,1
+jal x0, loop
+
+end:
+simucrash "finished!"
+```
