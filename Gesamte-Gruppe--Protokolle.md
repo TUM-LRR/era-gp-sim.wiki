@@ -40,7 +40,7 @@ Protokoll: @FelixOpolka
   * Eingaben anpassen
   * Konfiguration
   * Projekt gesamt speichern
-  * Speicher 64bit ermöglichen
+  * Speicher 64bit ermöglichen (Issue: #232)
   * GUI-Konsistenz
 
 * Abschlussformalitäten:
