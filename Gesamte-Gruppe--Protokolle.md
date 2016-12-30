@@ -36,7 +36,7 @@ Protokoll: @FelixOpolka
   * Schrift bei Memory zu klein
   * Text-Felder Hintergrund verstecken
   * Shortcuts einbauen
-  * Dauer vom Reset-Button
+  * Dauer vom Reset-Button (Issue: #215)
   * Eingaben anpassen
   * Konfiguration
   * Projekt gesamt speichern
