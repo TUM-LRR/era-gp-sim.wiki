@@ -8,11 +8,11 @@ strip: .resb 1
 
 start:
 addi x1, x0, startvalue
-sb x0, x1, 0
+sb x1, x0, 0
 addi x2, x0, num_stripes
 loop:
 srli x1, x1, 1
-sb x0, x1, 0
+sb x1, x0, 0
 addi x2, x2, -1
 simusleep 500
 bne x0, x2, loop
@@ -34,7 +34,7 @@ addi x4, x0, 1
 
 go_right:
 slli x1, x1, 1
-sw x0, x1, strip
+sw x1, x0, strip
 addi x2, x2, 1
 simusleep sleept
 bne x3, x2, go_right
@@ -42,7 +42,7 @@ jal x0, go_left
 
 go_left:
 srli x1, x1, 1
-sw x0, x1, strip
+sw x1, x0, strip
 addi x2, x2, -1
 simusleep sleept
 bne x4, x2, go_left
@@ -69,7 +69,7 @@ jal x0, main_loop
 
 show_num:
 lb x30, x1, numbers
-sb x0, x30, seg
+sb x30, x0, seg
 jalr x0, x3, 0
 ```
 # Lightstrip control with buttons
@@ -87,7 +87,7 @@ jalr x0, x3, 0
 
 init:
 addi x1, x0, 1
-sb x0, x1, out
+sb x1, x0, out
 addi x3, x0, left
 addi x4, x0, right
 loop:
@@ -100,12 +100,12 @@ jal x0, loop
 
 shift_l:
 srli x1, x1, 1
-sb x0, x1, out
+sb x1, x0, out
 sb x0, x0, input
 jal x0, end
 shift_r:
 slli x1, x1, 1
-sb x0, x1, out
+sb x1, x0, out
 sb x0, x0, input
 jal x0, end
 ```
@@ -133,7 +133,7 @@ lb x2, x1, console
 beq x0, x2, end
 beq x4, x2, change_case_end
 xori x2, x2, 0b100000
-sb x1, x2, console
+sb x2, x1, console
 change_case_end:
 jalr x0, x3, 0
 
@@ -152,7 +152,7 @@ data: .byte "Some crazy long string to copy"
 loop:
 lb x2, x1, data
 beq x0, x2, end
-sb x1, x2, to
+sb x2, x1, to
 addi x1,x1,1
 jal x0, loop
 
