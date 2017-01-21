@@ -1,3 +1,5 @@
+These program snippets demonstrate basic functionality of this simulator. The snippets can also be found in the [example-programs](https://github.com/TUM-LRR/era-gp-sim/tree/master/example-programs) folder in the repository under similar names.
+
 # Simple Lightstrip
 * RISC-V 32 bit
 * Lightstrip component (memory address: 0; number of strips: 8)
