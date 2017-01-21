@@ -2,10 +2,14 @@
 * RISC-V 32 bit
 * Lightstrip component (memory address: 0; number of strips: 8)
 ```
+; Config: lightstrip (8 strips, start address 0x0)
+.section data ; Start a data section to define values in memory
 strip: .resb 1
 .equ startvalue, 0xff
 .equ num_stripes, 8
+.equ sleeptime, 500
 
+.section text ; The code follows
 start:
 addi x1, x0, startvalue
 sb x1, x0, 0
@@ -14,7 +18,7 @@ loop:
 srli x1, x1, 1
 sb x1, x0, 0
 addi x2, x2, -1
-simusleep 500
+simusleep sleeptime
 bne x0, x2, loop
 jal x0, start
 ```
@@ -22,11 +26,14 @@ jal x0, start
 * RISC-V 32 bit
 * Lightstrip component (memory address: 0; number of strips: 16)
 ```
+; Config: lightstrip (16 strips, start address 0x0)
+.section data
 .resb 2
 .equ strip, 0
 .equ bars, 16
 .equ sleept, 250
 
+.section text
 addi x1, x0, 1
 addi x2, x0, 1
 addi x3, x0, bars
@@ -52,10 +59,13 @@ jal x0, go_right
 * RISC-V 32 bit
 * seven-segment component (memory address: 0)
 ```
+; Config seven-segment (start address 0x0)
+.section data
 .equ seg, 0
 .resb 2
 numbers: .byte 0b111111, 0b110, 0b1011011, 0b1001111, 0b1100110, 0b1101101,0b1111101,0b111,0b1111111,0b1101111
 
+.section text
 init:
 addi x1, x0, 0
 addi x2, x0, 10
@@ -75,15 +85,17 @@ jalr x0, x3, 0
 # Lightstrip control with buttons
 * RISC-V 32 bit
 * arrow button input component (memory address: 0)
-* lightstrip component (memory address: 1; number of strips: 8)
+* lightstrip component (memory address: 4; number of strips: 8)
 ```
 ; Config: Pfeiltasten src=0
-; Lightstrip 8 stripes; src = 1
-.resb 2
+; Lightstrip 8 stripes; src = 4
+.section data
+.resb 5
 .equ input, 0
-.equ out, 1
+.equ out, 4
 .equ left, 0x3
 .equ right, 0x1
+.section text
 
 init:
 addi x1, x0, 1
@@ -113,9 +125,12 @@ jal x0, end
 * RISC-V 32 bit
 * console (memory address: 0, mode: array-based)
 ```
+; Config: console at address 0x0
+.section data
 console: .byte "Some long text"
-.byte 0
+.byte 0 ; The obligatory zero byte
 
+.section text
 start:
 addi x1, x0, 0
 addi x4, x0, 0x20
@@ -138,7 +153,8 @@ change_case_end:
 jalr x0, x3, 0
 
 end:
-add x0, x0, x0
+nop ; Just to stop the execution
+; simucrash "finished" would also be fine
 ```
 # strcpy
 * RISC-V 32bit
@@ -146,7 +162,7 @@ add x0, x0, x0
 ```
 .section data
 data: .byte "Some crazy long string to copy"
-.equ  to, 0x80
+.equ  to, 0x80; = 128
 
 .section text
 loop:
