@@ -23,6 +23,6 @@ Was ist noch zu tun?
 * 3.3.5 GUI [Felix/Andi/Sabine]
 * 3.4.2 Implementierung der Instruktionen [Erik]
 * 3.4.3 Implementierung eines Parsers [David/Dominik]
-* 3.4.4 Hinzufügen einer neuen GUI-Komponente [Felix]
+* 3.4.4 Hinzufügen einer neuen GUI-Komponente [Sabine]
 
 # Teambericht [Peter]
