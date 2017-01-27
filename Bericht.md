@@ -1,11 +1,11 @@
 Was ist noch zu tun?
 # Benutzeranleitung
 * 2.2 Überblick über den Simulator [Felix]
-* 2.2.1 Speichern/Laden [Jan]
-* 2.2.1 Snapshots [Jan]
+* 2.2.1 Speichern/Laden [Felix]
+* 2.2.1 Snapshots [Felix]
 * 2.2.2 Editor [Felix]
-* 2.2.2 Hilfetextkomponente [Andi]
-* 2.2.3 Ausführung [Jan]
+* 2.2.2 Hilfetextkomponente [Felix]
+* 2.2.3 Ausführung [Felix]
 * 2.2.4 Fehlt Pixeldisplay [Daniel]
 * 2.2.5 Sonstige Features [tbd]
 * 2.3 Konfiguration [Andi]
